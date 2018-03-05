@@ -9,7 +9,7 @@ To start the analysis make your selection in the sidebar on the left. Your choic
 * Exclude sub-specialties
 * Include sub-specialties
 
-**4.** Select the route of admission
+**4.** Select the route of admission.
 
 **5.** For analysing **diagnostics** choose the test from the dropdown menu in the diagnostics section and define the time to the first test. 
 
